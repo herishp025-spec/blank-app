@@ -1,19 +1,26 @@
-# 🎈 Blank app template
+# 🏏 IPL Schedule Teller
 
-A simple Streamlit app template for you to modify!
+A Streamlit website that shows:
+- Yesterday's IPL match
+- Today's IPL match
+- Tomorrow's IPL match
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+It refreshes cached schedule data every **1 day (86400 seconds)**.
 
-### How to run it on your own machine
+## Run locally
 
-1. Install the requirements
+1. Install dependencies
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+```bash
+pip install -r requirements.txt
+```
 
-2. Run the app
+2. Start app
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+```bash
+streamlit run streamlit_app.py
+```
+
+## Update schedule data
+
+Edit the `IPL_MATCHES` list in `streamlit_app.py` to keep fixtures/results current.
